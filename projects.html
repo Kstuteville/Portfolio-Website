@@ -1141,6 +1141,7 @@
                  to the theme they care about. -->
             <nav class="projects-jump" aria-label="Project categories">
                 <a href="#group-disney">Walt Disney Imagineering R&amp;D</a>
+                <a href="#group-robotics">Robotics</a>
                 <a href="#group-research">Research</a>
                 <a href="#group-games">Games &amp; Interactive</a>
                 <a href="#group-code">Code &amp; Repos</a>
@@ -1184,6 +1185,50 @@
                     <div class="expand-indicator">Click to view full project details ↓</div>
                 </a>
 
+                </div>
+            </section>
+
+            <section class="projects-group" id="group-robotics">
+                <h2 class="group-title">Robotics</h2>
+                <p class="group-blurb">Robot control, agentic assistants, and simulation.</p>
+                <div class="projects-overview">
+                    <a href="#lerobot-arm" class="project-preview featured">
+                        <div class="preview-image">
+                            <img src="websitepngs/robot-arm-preview.png" alt="TouchDesigner control interface above the physical LeRobot arm" style="object-fit: contain; background: #151515;" loading="lazy">
+                        </div>
+                        <div class="preview-content">
+                            <span class="preview-badge">Robotics · Interface Design</span>
+                            <h3>LeRobot × TouchDesigner</h3>
+                            <p class="subtitle">From open-source robot arm to interactive control</p>
+                            <p>I built a robot arm using LeRobot’s open-source repository and control it through a TouchDesigner interface.</p>
+                            <div class="preview-tags"><span class="preview-tag">LeRobot</span><span class="preview-tag">TouchDesigner</span><span class="preview-tag">Robot Control</span></div>
+                        </div>
+                        <div class="expand-indicator">View project + video ↓</div>
+                    </a>
+                    <a href="#bmo" class="project-preview">
+                        <div class="preview-image">
+                            <img src="websitepngs/IMG_9254.jpg" alt="BMO assistant in its turquoise enclosure with a smiling screen" loading="lazy" style="object-fit: contain; background: #151515;">
+                        </div>
+                        <div class="preview-content">
+                            <span class="preview-badge">Agentic AI · Physical Computing</span>
+                            <h3>BMO</h3>
+                            <p class="subtitle">An AI assistant you can talk to</p>
+                            <p>Built with a Raspberry Pi and an offline model, BMO answers general knowledge questions and notifies you about events on your Google Calendar.</p>
+                            <div class="preview-tags"><span class="preview-tag">Raspberry Pi</span><span class="preview-tag">Offline Model</span><span class="preview-tag">Google Calendar</span></div>
+                        </div>
+                        <div class="expand-indicator">View project + setup ↓</div>
+                    </a>
+                    <a href="#arc-simulation" class="project-preview">
+                        <div class="preview-image"><img src="websitepngs/arc-sim-battle.png" alt="ArcSim battle simulation interface with behavior controls and robot camera view" loading="lazy" style="object-fit: contain; background: #111820;"></div>
+                        <div class="preview-content">
+                            <span class="preview-badge">Robotics · Sim-to-Real</span>
+                            <h3>Arc Robotics NYU</h3>
+                            <p class="subtitle">NYU Ultraviolet · Simulation Lead</p>
+                            <p>We built a Gazebo robot simulator for the NYU Ultraviolet team to test autonomy, behavior, computer vision, and LiDAR navigation—with proven sim-to-real transfer.</p>
+                            <div class="preview-tags"><span class="preview-tag">Gazebo</span><span class="preview-tag">Computer Vision</span><span class="preview-tag">LiDAR</span></div>
+                        </div>
+                        <div class="expand-indicator">View simulation + screenshots ↓</div>
+                    </a>
                 </div>
             </section>
 
@@ -1447,6 +1492,56 @@
             </section>
 
             <!-- DETAILED PROJECT SECTIONS BELOW -->
+
+            <!-- Robotics project details -->
+                <div class="featured-project" id="lerobot-arm">
+                    <div class="featured-badge">Robotics</div>
+                    <h2>LeRobot × TouchDesigner</h2>
+                    <p class="subtitle">Building a robot arm and its control interface</p>
+                    <p>I built a robot arm from LeRobot’s open-source repository and connected it to a TouchDesigner interface to control the arm. Watch the project walkthrough below.</p>
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/ebfrsRtFCbA" title="LeRobot robot arm controlled with TouchDesigner — project walkthrough" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <a class="doc-link" href="https://www.youtube.com/watch?v=ebfrsRtFCbA" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+                </div>
+                <div class="featured-project" id="bmo" style="margin-top: 3rem;">
+                    <div class="featured-badge">Agentic AI Assistant</div>
+                    <h2>BMO</h2>
+                    <p class="subtitle">Conversation, everyday questions, and calendar reminders</p>
+                    <p>I built BMO with a Raspberry Pi and an offline AI model. You can talk to the assistant, ask general knowledge questions, and receive notifications about events on your Google Calendar.</p>
+                    <div class="tech-tags"><span class="tech-tag">Raspberry Pi</span><span class="tech-tag">Offline Model</span><span class="tech-tag">Conversational AI</span><span class="tech-tag">Google Calendar</span></div>
+                    <h3 style="color: var(--dr-accent);">Hardware &amp; Setup</h3>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
+                        <figure style="margin: 0;">
+                            <img src="websitepngs/IMG_9252.jpg" alt="BMO enclosure open with the Raspberry Pi, display, and speaker during assembly" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 12px;">
+                            <figcaption style="color: #ccc; margin-top: 0.75rem;">Assembling the enclosure, display, and Raspberry Pi.</figcaption>
+                        </figure>
+                        <figure style="margin: 0;">
+                            <img src="websitepngs/IMG_9253.jpg" alt="BMO display showing the Raspberry Pi terminal during software setup" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 12px;">
+                            <figcaption style="color: #ccc; margin-top: 0.75rem;">Setting up the software on the Raspberry Pi.</figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+            <div class="featured-project" id="arc-simulation" style="margin-top: 3rem; margin-bottom: 3rem;">
+                <div class="featured-badge">NYU Ultraviolet · Simulation Lead</div>
+                <h2>Arc Robotics NYU Simulation</h2>
+                <p class="subtitle">Gazebo simulation with proven sim-to-real transfer</p>
+                <p>As simulation lead, I worked with our team to build a robot simulator for NYU Ultraviolet. We made it easier to test robot autonomy, behavior, computer vision, and navigation in Gazebo before running on physical robots. The system supports LiDAR localization and point-cloud navigation, with proven transfer from simulation to the real robot.</p>
+                <div class="tech-tags"><span class="tech-tag">Gazebo</span><span class="tech-tag">Sim-to-Real</span><span class="tech-tag">Autonomy</span><span class="tech-tag">Computer Vision</span><span class="tech-tag">LiDAR Localization</span><span class="tech-tag">Point Clouds</span></div>
+                <h3 style="color: var(--dr-accent);">Computer Vision &amp; Simulated Battle</h3>
+                <p>Test robot behavior and computer vision in simulated battles, including damage, through an interface that makes it easy for the team to run and inspect scenarios.</p>
+                <img src="websitepngs/arc-sim-battle.png" alt="ArcSim simulated battle dashboard showing behavior rules, match controls, and computer vision detections" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 12px;">
+                <div class="project-subsection">
+                    <h3 style="color: var(--dr-accent);">Navigation, LiDAR &amp; Localization</h3>
+                    <p>Test robot navigation using LiDAR, point clouds, and localization in the simulated arena.</p>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 1.5rem; align-items: start;">
+                        <figure style="margin: 0;"><img src="websitepngs/arc-sim-localization.png" alt="Robot position on a navigation map with obstacles" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 12px;"><figcaption style="color: #ccc; margin-top: 0.75rem;">Navigation and localization map.</figcaption></figure>
+                        <figure style="margin: 0;"><img src="websitepngs/arc-sim-pointcloud.png" alt="LiDAR point cloud above the corresponding arena in Gazebo" loading="lazy" style="display: block; width: 100%; height: auto; border-radius: 12px;"><figcaption style="color: #ccc; margin-top: 0.75rem;">LiDAR point-cloud visualization and the Gazebo arena.</figcaption></figure>
+                    </div>
+                </div>
+                <p style="margin-top: 2rem; color: var(--dr-accent);">Videos coming soon: computer vision and simulated battle, plus LiDAR navigation, point clouds, and localization.</p>
+            </div>
 
             <!-- Star Wars: Anzellans Detail -->
             <div class="featured-project" id="starwarsanzellans">
@@ -1958,11 +2053,17 @@
                 <p>Veilbound is my flagship project, a cinematic 3D RPG that pushes the boundaries of interactive storytelling through adaptive AI and emotionally responsive gameplay. Set in a cursed kingdom plagued by supernatural forces, players embody Inara, a female exorcist navigating a world where every decision shapes not just the story, but how the world itself responds to your presence.</p>
                 
                 <div class="cinematic-showcase">
-                    <div class="cinematic-image">
-                         <img src="Screenshot 2026-02-16 at 1.45.40 PM.png" alt="Cinematic showcase image">
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/YMsQjE0zguM"
+                                title="Veilbound Cinematic Trailer"
+                                loading="lazy"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                allowfullscreen>
+                        </iframe>
                     </div>
 
-                    <p class="cinematic-caption">Cinematic Prototype for Veilbound - Created in Unreal Engine featuring particle effects, motion capture animation, and camera sequencer. Music by Sarah Schachner</p>
+                    <p class="cinematic-caption">Veilbound cinematic trailer · Unreal Engine 5</p>
                 </div>
                 
                 <div class="project-status">
